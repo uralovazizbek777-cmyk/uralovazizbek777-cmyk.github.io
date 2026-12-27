@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.uralovazizbek777_cmyk.twa",
+    "sha256_cert_fingerprints": ["FD:DF:1E:35:81:B6:F6:6E:83:FD:7F:F6:3B:A0:83:4A:D8:CC:EF:4E:80:CE:34:F5:79:20:49:A3:5B:EF:A0:30"]
+  }
+}]
